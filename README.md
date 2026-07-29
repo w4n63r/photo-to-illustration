@@ -1,5 +1,7 @@
 # Photo to Illustration
 
+[![skills.sh](https://skills.sh/b/w4n63r/photo-to-illustration)](https://skills.sh/w4n63r/photo-to-illustration)
+
 A reusable AI skill that transforms portrait and fashion photographs into hand-drawn editorial illustrations.
 
 ## What It Does
@@ -25,7 +27,7 @@ Transform this photograph into a hand-drawn fashion editorial illustration. Use 
 ## Install as a Skill
 
 ```bash
-npx skills add <your-github-username>/photo-to-illustration
+npx skills add w4n63r/photo-to-illustration
 ```
 
 ## Documentation
